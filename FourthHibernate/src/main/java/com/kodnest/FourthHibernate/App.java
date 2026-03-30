@@ -15,6 +15,8 @@ public class App
 {
     public static void main( String[] args )
     {
+    	
+    	// test change
     	Scanner sc = new Scanner(System.in);
         // Hibernate steps
     	
